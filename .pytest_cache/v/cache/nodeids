@@ -1,0 +1,4 @@
+[
+  "tests/test_pdf_source.py::test_defaults_to_existing_index_when_no_upload",
+  "tests/test_pdf_source.py::test_uploaded_file_takes_priority_over_default"
+]

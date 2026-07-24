@@ -1,0 +1,641 @@
+[
+  {
+    "id": "d2c51c9f-613f-4182-bea4-f2dae33671de",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "2024-financial-statements-en.pdf",
+    "prompt": "Uploaded document 2024-financial-statements-en.pdf",
+    "response": "Saved and selected 2024-financial-statements-en.pdf for analysis.",
+    "timestamp": "2026-07-17T16:28:17.953562Z"
+  },
+  {
+    "id": "b07994c6-8666-4ece-8de5-369ac3701fce",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "AI Insights",
+    "document_name": "20260717162817_2024-financial-statements-en.pdf",
+    "prompt": "Summarize the key takeaways from the uploaded report.",
+    "response": "Based on the provided context, the key takeaways from the report are:\n\n1. There is no material misstatement of other information, and therefore, nothing to report in this regard.\n2. The report assesses the ageing of trade spend accruals and tests transactions with customers to ensure completeness and accuracy of accruals.\n3. The disclosure provided in Note 1 and Note 3 of the consolidated financial statements is assessed in relation to relevant accounting standards.\n4. A reconciliation from invested capital and goodwill and intangible assets to total assets is provided, showing an increase in total assets from CHF 126,550 million in 2023 to CHF 139,264 million in 2024.\n\nI could not find any other significant information or conclusions in the provided context.",
+    "timestamp": "2026-07-17T16:30:17.823850Z"
+  },
+  {
+    "id": "36a4aaba-f1cf-41a9-b378-e57b98d6b487",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T16:35:04.983729Z"
+  },
+  {
+    "id": "162c207f-4ec7-49f0-ac21-8676360c1519",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T16:39:45.992412Z"
+  },
+  {
+    "id": "cb46bd50-b8f9-4807-9eff-982616a23dd5",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T16:42:01.135100Z"
+  },
+  {
+    "id": "27d0d921-9025-49ca-85a3-2bd63a093bd2",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "2024-financial-statements-en.pdf",
+    "prompt": "Uploaded document 2024-financial-statements-en.pdf",
+    "response": "Saved and selected 2024-financial-statements-en.pdf for analysis.",
+    "timestamp": "2026-07-17T16:43:47.941803Z"
+  },
+  {
+    "id": "b536ad4f-2eec-41f0-bef3-f6c0aeae326c",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T16:44:37.846924Z"
+  },
+  {
+    "id": "52f5c5c7-150f-4436-b2b8-2b30d3465157",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T16:45:00.975841Z"
+  },
+  {
+    "id": "f02cb587-50b8-4a8f-a485-c5fccd89a466",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T16:46:10.527269Z"
+  },
+  {
+    "id": "27527f31-12b7-4308-bab7-d507ac8e84c4",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T16:51:18.698674Z"
+  },
+  {
+    "id": "09bc0229-32a2-4892-b37d-b9a58e66678e",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "Small-Foundation-Annual-Report-2019.pdf",
+    "prompt": "Uploaded document Small-Foundation-Annual-Report-2019.pdf",
+    "response": "Saved and selected Small-Foundation-Annual-Report-2019.pdf for analysis.",
+    "timestamp": "2026-07-17T16:58:35.407004Z"
+  },
+  {
+    "id": "182c1faa-c8bf-471d-8295-796b5b29d9bf",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T17:05:39.356148Z"
+  },
+  {
+    "id": "4729afbc-d767-4fdc-83af-dfb997e84857",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717170539_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: HIGH, score: 100",
+    "timestamp": "2026-07-17T17:06:11.970086Z"
+  },
+  {
+    "id": "0a52035a-d8fe-4739-9fd7-10b62dfe742a",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "2024-financial-statements-en.pdf",
+    "prompt": "Uploaded document 2024-financial-statements-en.pdf",
+    "response": "Saved and selected 2024-financial-statements-en.pdf for analysis.",
+    "timestamp": "2026-07-17T17:06:42.623872Z"
+  },
+  {
+    "id": "9bf937bd-f4e3-41df-9a7e-43cf683fad7a",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717170640_2024-financial-statements-en.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: HIGH, score: 100",
+    "timestamp": "2026-07-17T17:07:19.668627Z"
+  },
+  {
+    "id": "0ee6c01a-9081-4edc-83d8-9491891f12bc",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T17:17:35.994212Z"
+  },
+  {
+    "id": "b1c1b652-c108-40f1-9bc5-24fea6e24c89",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "Small-Foundation-Annual-Report-2019.pdf",
+    "prompt": "Uploaded document Small-Foundation-Annual-Report-2019.pdf",
+    "response": "Saved and selected Small-Foundation-Annual-Report-2019.pdf for analysis.",
+    "timestamp": "2026-07-17T17:20:40.177409Z"
+  },
+  {
+    "id": "c36c9907-c6ce-4923-a8a3-0df9d82655cf",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717172040_Small-Foundation-Annual-Report-2019.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: HIGH, score: 100",
+    "timestamp": "2026-07-17T17:20:44.504656Z"
+  },
+  {
+    "id": "f09635c0-1436-4a1a-b557-0ef16629ccf3",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T17:21:11.794393Z"
+  },
+  {
+    "id": "48cd5ca4-823d-45a3-b583-10810edd9aad",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717172111_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: HIGH, score: 100",
+    "timestamp": "2026-07-17T17:21:38.204937Z"
+  },
+  {
+    "id": "b41d91b8-95a3-4e0d-892f-cf78d8e3f0f8",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "Meta-03-31-2024-Exhibit-99-1_FINAL.pdf",
+    "prompt": "Uploaded document Meta-03-31-2024-Exhibit-99-1_FINAL.pdf",
+    "response": "Saved and selected Meta-03-31-2024-Exhibit-99-1_FINAL.pdf for analysis.",
+    "timestamp": "2026-07-17T17:25:55.033070Z"
+  },
+  {
+    "id": "0791301e-0d79-490a-8476-f5cbf784dc48",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717172554_Meta-03-31-2024-Exhibit-99-1_FINAL.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: MEDIUM, score: 57",
+    "timestamp": "2026-07-17T17:26:03.084860Z"
+  },
+  {
+    "id": "c51a28ce-7dbf-4467-93ed-c3557419f68e",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "FINAL Annual Report.pdf",
+    "prompt": "Uploaded document FINAL Annual Report.pdf",
+    "response": "Saved and selected FINAL Annual Report.pdf for analysis.",
+    "timestamp": "2026-07-17T17:36:44.162680Z"
+  },
+  {
+    "id": "2e2181a1-c537-451d-a233-e8d4d772dba6",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717173643_FINAL Annual Report.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: MEDIUM, score: 38",
+    "timestamp": "2026-07-17T17:37:17.992406Z"
+  },
+  {
+    "id": "983d1f24-efbf-4616-92ac-3ea4e4b55c08",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T17:42:52.373611Z"
+  },
+  {
+    "id": "bf533bcd-c52e-485c-8db7-0087e823fde4",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717174252_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: LOW, score: 13",
+    "timestamp": "2026-07-17T17:43:17.322955Z"
+  },
+  {
+    "id": "30cc1344-9b3b-4e2c-bd24-f5d43c387dd0",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "2024-financial-statements-en.pdf",
+    "prompt": "Uploaded document 2024-financial-statements-en.pdf",
+    "response": "Saved and selected 2024-financial-statements-en.pdf for analysis.",
+    "timestamp": "2026-07-17T17:43:42.277987Z"
+  },
+  {
+    "id": "e8df226b-c8ff-48cf-8a8e-2e1e84da5854",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717174342_2024-financial-statements-en.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: MEDIUM, score: 49",
+    "timestamp": "2026-07-17T17:44:08.410723Z"
+  },
+  {
+    "id": "e5af3af1-b30b-4430-b39e-d4fc7fbc981a",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "FINAL Annual Report.pdf",
+    "prompt": "Uploaded document FINAL Annual Report.pdf",
+    "response": "Saved and selected FINAL Annual Report.pdf for analysis.",
+    "timestamp": "2026-07-17T17:47:05.077422Z"
+  },
+  {
+    "id": "8e53a9a8-a204-42ef-b3d0-42790ed849b4",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717174704_FINAL Annual Report.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: MEDIUM, score: 38",
+    "timestamp": "2026-07-17T17:47:38.740863Z"
+  },
+  {
+    "id": "3f7138e6-fe9e-4cd5-8d1f-e7c5a5b53908",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T17:47:53.231018Z"
+  },
+  {
+    "id": "0310e341-ec77-42cd-9fbe-6293569a9304",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717174753_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: LOW, score: 13",
+    "timestamp": "2026-07-17T17:48:19.412382Z"
+  },
+  {
+    "id": "939e71e8-075f-43b0-8d79-26374741d11d",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T17:52:27.913214Z"
+  },
+  {
+    "id": "47dd5d7c-4875-4a33-950d-76e800aca050",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717175227_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: LOW, score: 13",
+    "timestamp": "2026-07-17T17:52:53.834194Z"
+  },
+  {
+    "id": "9d92d9e0-008b-4ea9-b544-6f850ab85eed",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T17:54:48.109223Z"
+  },
+  {
+    "id": "4b068dcf-49f8-4567-9c09-eb58b973d35b",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717175447_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: LOW, score: 13",
+    "timestamp": "2026-07-17T17:55:13.918435Z"
+  },
+  {
+    "id": "68f756b8-d89e-4112-82bd-1107860ad9fe",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Ratio Analysis",
+    "document_name": "20260717175447_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated active corporate ratio metrics",
+    "response": "CR: 2.41x, OM: 28.40x, DE: 0.85x",
+    "timestamp": "2026-07-17T17:55:40.624390Z"
+  },
+  {
+    "id": "109e331e-fa19-4267-a405-05b56bbd4a18",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Ratio Analysis",
+    "document_name": "20260717175447_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated active corporate ratio metrics",
+    "response": "CR: 2.41x, OM: 28.40x, DE: 0.85x",
+    "timestamp": "2026-07-17T17:56:09.593057Z"
+  },
+  {
+    "id": "c9a2c44a-e323-422b-be4c-837d7a2c5ffa",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Ratio Analysis",
+    "document_name": "20260717175447_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated active corporate ratio metrics",
+    "response": "CR: 2.41x, OM: 28.40x, DE: 0.85x",
+    "timestamp": "2026-07-17T17:56:37.118221Z"
+  },
+  {
+    "id": "d71a6482-011c-4633-bfb8-858bca6a8581",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Ratio Analysis",
+    "document_name": "20260717175447_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated active corporate ratio metrics",
+    "response": "CR: 2.41x, OM: 28.40x, DE: 0.85x",
+    "timestamp": "2026-07-17T17:57:10.185414Z"
+  },
+  {
+    "id": "a8163359-ea68-4eef-ae86-141017203633",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T18:02:32.351460Z"
+  },
+  {
+    "id": "85f20ca7-8361-4607-89bf-2d40e4d7d25a",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717180232_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: LOW, score: 13",
+    "timestamp": "2026-07-17T18:03:02.063288Z"
+  },
+  {
+    "id": "43f15867-47fe-46c6-aa27-b18e534a1d8b",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Ratio Analysis",
+    "document_name": "20260717180232_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic ratio metrics from upload",
+    "response": "CR: 2.41x, OM: 28.4%, DE: 0.85x",
+    "timestamp": "2026-07-17T18:03:42.981589Z"
+  },
+  {
+    "id": "2c892760-ee7c-4651-aff2-0c65f7a2f8e5",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Ratio Analysis",
+    "document_name": "20260717180232_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic ratio metrics from upload",
+    "response": "CR: 2.41x, OM: 28.4%, DE: 0.85x",
+    "timestamp": "2026-07-17T18:04:19.806665Z"
+  },
+  {
+    "id": "0d2500a3-276b-4284-aabf-b45ab4350e7c",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Ratio Analysis",
+    "document_name": "20260717180232_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic ratio metrics from upload",
+    "response": "CR: 2.41x, OM: 28.4%, DE: 0.85x",
+    "timestamp": "2026-07-17T18:06:38.959275Z"
+  },
+  {
+    "id": "bce5baa4-3ad3-481b-9fee-6dab68e76683",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T18:09:17.682203Z"
+  },
+  {
+    "id": "508a68d9-bb66-4d2b-901a-6322974c2ffb",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717180917_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: LOW, score: 13",
+    "timestamp": "2026-07-17T18:09:44.461213Z"
+  },
+  {
+    "id": "c5691e5c-1257-4967-bc22-c7fd87a70c7f",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Ratio Analysis",
+    "document_name": "20260717180917_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic ratios portfolio metrics",
+    "response": "CR: 3.04x, OM: 42.4%, DE: 0.35x",
+    "timestamp": "2026-07-17T18:10:11.355297Z"
+  },
+  {
+    "id": "42dcb025-c5b4-43d2-a7c9-efbee815e8d5",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T18:12:51.804430Z"
+  },
+  {
+    "id": "1926b53f-e7c5-448d-9ccb-8f4575644a47",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717181251_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: LOW, score: 13",
+    "timestamp": "2026-07-17T18:13:17.550648Z"
+  },
+  {
+    "id": "e7515db0-10af-459f-b528-09cf2c3df90f",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Ratio Analysis",
+    "document_name": "20260717181251_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic ratios portfolio metrics",
+    "response": "CR: 3.05x, OM: 42.5%, DE: 0.46x",
+    "timestamp": "2026-07-17T18:13:48.302320Z"
+  },
+  {
+    "id": "d947aa5c-ee8b-49f8-898c-f53a5195dbad",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Ratio Analysis",
+    "document_name": "20260717181251_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic ratios portfolio metrics",
+    "response": "CR: 3.05x, OM: 42.5%, DE: 0.46x",
+    "timestamp": "2026-07-17T18:14:16.906066Z"
+  },
+  {
+    "id": "271cdca5-5c6d-426a-9fef-c0bfe2cf4da4",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T18:15:53.080768Z"
+  },
+  {
+    "id": "0ea4f43e-1bf0-4ae8-b5a7-476754156ba1",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Ratio Analysis",
+    "document_name": "20260717181552_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic ratios portfolio metrics",
+    "response": "CR: 2.83x, OM: 40.3%, DE: 0.34x",
+    "timestamp": "2026-07-17T18:16:21.662256Z"
+  },
+  {
+    "id": "909bd3a3-3b65-4d25-bbf8-223cbcd52d95",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717181552_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: LOW, score: 13",
+    "timestamp": "2026-07-17T18:16:54.577945Z"
+  },
+  {
+    "id": "839dc776-eb1e-456e-93e4-8cc8b03a1dc3",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "FINAL Annual Report.pdf",
+    "prompt": "Uploaded document FINAL Annual Report.pdf",
+    "response": "Saved and selected FINAL Annual Report.pdf for analysis.",
+    "timestamp": "2026-07-17T18:17:04.644273Z"
+  },
+  {
+    "id": "85a41826-7351-4a1c-8c39-ba6d7ea03553",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717181704_FINAL Annual Report.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: MEDIUM, score: 38",
+    "timestamp": "2026-07-17T18:17:44.462133Z"
+  },
+  {
+    "id": "61512e46-f336-4050-a677-197f889570e5",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Ratio Analysis",
+    "document_name": "20260717181704_FINAL Annual Report.pdf",
+    "prompt": "Generated dynamic ratios portfolio metrics",
+    "response": "CR: 2.41x, OM: 3.0%, DE: 3.00x",
+    "timestamp": "2026-07-17T18:18:20.592262Z"
+  },
+  {
+    "id": "95328ad8-a4ff-4917-ad1e-bcf9aa9e0615",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "2024-financial-statements-en.pdf",
+    "prompt": "Uploaded document 2024-financial-statements-en.pdf",
+    "response": "Saved and selected 2024-financial-statements-en.pdf for analysis.",
+    "timestamp": "2026-07-17T18:22:58.193411Z"
+  },
+  {
+    "id": "5a054a01-9403-4ff0-b651-f4d107fdde70",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717182258_2024-financial-statements-en.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: MEDIUM, score: 49",
+    "timestamp": "2026-07-17T18:23:24.121427Z"
+  },
+  {
+    "id": "93a86989-1935-456f-a71c-516852c49dfb",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "Small-Foundation-Annual-Report-2019.pdf",
+    "prompt": "Uploaded document Small-Foundation-Annual-Report-2019.pdf",
+    "response": "Saved and selected Small-Foundation-Annual-Report-2019.pdf for analysis.",
+    "timestamp": "2026-07-17T18:25:52.584005Z"
+  },
+  {
+    "id": "83e518a4-843c-4cee-bbe3-1d62245bb6d9",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T18:28:48.930323Z"
+  },
+  {
+    "id": "58d60805-5507-4932-81d8-e2e11b9a2a39",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717182848_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: LOW, score: 13",
+    "timestamp": "2026-07-17T18:29:14.419977Z"
+  },
+  {
+    "id": "3e71de0f-d340-42fb-9bf7-418ed88af076",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Ratio Analysis",
+    "document_name": "20260717182848_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic ratios portfolio metrics",
+    "response": "CR: 3.07x, OM: 42.7%, DE: 0.38x",
+    "timestamp": "2026-07-17T18:29:41.405569Z"
+  },
+  {
+    "id": "3e851190-320d-403a-8535-77f2bbd17103",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T18:36:25.058935Z"
+  },
+  {
+    "id": "d7ed20d3-585d-493d-a546-133f4056ecce",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "Small-Foundation-Annual-Report-2019.pdf",
+    "prompt": "Uploaded document Small-Foundation-Annual-Report-2019.pdf",
+    "response": "Saved and selected Small-Foundation-Annual-Report-2019.pdf for analysis.",
+    "timestamp": "2026-07-17T18:40:46.199895Z"
+  },
+  {
+    "id": "d245bfb6-77d3-4e77-baad-979d2cac26ab",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "FINAL Annual Report.pdf",
+    "prompt": "Uploaded document FINAL Annual Report.pdf",
+    "response": "Saved and selected FINAL Annual Report.pdf for analysis.",
+    "timestamp": "2026-07-17T18:45:20.589868Z"
+  },
+  {
+    "id": "690e44f9-f8bf-47d8-beb3-ff1accd4f315",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Upload",
+    "document_name": "BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Uploaded document BMW-AG-Financial-Statements-2025-en.pdf",
+    "response": "Saved and selected BMW-AG-Financial-Statements-2025-en.pdf for analysis.",
+    "timestamp": "2026-07-17T18:58:35.008555Z"
+  },
+  {
+    "id": "ea23cdc5-131f-4e88-a81e-7add28a419fa",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "AI Insights",
+    "document_name": "20260717185834_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "which company's data is given in the pdf",
+    "response": "The company's data given in the report is for BMW AG.",
+    "timestamp": "2026-07-17T19:01:59.262829Z"
+  },
+  {
+    "id": "62aa219f-cedf-41ca-906b-904528b378a6",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Ratio Analysis",
+    "document_name": "20260717185834_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic ratios portfolio metrics",
+    "response": "CR: 2.67x, OM: 38.7%, DE: 0.48x",
+    "timestamp": "2026-07-17T19:03:29.980572Z"
+  },
+  {
+    "id": "e9e8020a-57f6-483c-b424-6a227c73838d",
+    "email": "lalithasrikandru@gmail.com",
+    "page": "Risk Assessment",
+    "document_name": "20260717185834_BMW-AG-Financial-Statements-2025-en.pdf",
+    "prompt": "Generated dynamic risk assessment",
+    "response": "Risk level: LOW, score: 13",
+    "timestamp": "2026-07-17T19:04:08.081036Z"
+  }
+]
